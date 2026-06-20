@@ -1715,6 +1715,7 @@
 - [**19**Star][2m] [C++] [markopaul0/datagramtunneler](https://github.com/markopaul0/datagramtunneler) Simple C++ cross-platform client/server app forwarding UDP datagrams through a TCP connection.
 - [**18**Star][7m] [Go] [dsnet/sshtunnel](https://github.com/dsnet/sshtunnel) SSH daemon for creating forward and reverse tunnels.
 - [**17**Star][4y] [Py] [notsosecure/icmp_tunnel_ex_filtrate](https://github.com/notsosecure/icmp_tunnel_ex_filtrate) Code snippet accompanying blog post
+- [**54**Star][0d] [Rust] [Eljaja/BibaVPN](https://github.com/Eljaja/BibaVPN) Self-hosted SOCKS5 and HTTP CONNECT tunnel over TLS+WebSocket for single-VPS deployments
 - [**14**Star][2m] [Py] [codepr/aiotunnel](https://github.com/codepr/aiotunnel) HTTP tunnel on top of aiohttp and asyncio
 - [**14**Star][2m] [Java] [testingbot/testingbot-tunnel](https://github.com/testingbot/testingbot-tunnel) Tunnel to run Cloud Selenium tests on your local computer
 - [**8**Star][1y] [C] [lalawue/m_tunnel](https://github.com/lalawue/m_tunnel) A Secure Tunnel with SOCKS5 Proxy Interface, support Linux/MacOS/FreeBSD/Windows
